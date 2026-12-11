@@ -44,6 +44,12 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 Real-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via `pip install livekit-plugins-spatialreal`. Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.
 
+**LivLiv Player — Lightweight WebGL2 2.5D Avatar Player for Layered PSD, NB3 Rigs, VRM & PNGTuber.**<br>
+*LivLiv Team.*<br>
+2026. [[GitHub](https://github.com/livliv-dev/player)] [[Live Demo](https://livliv-dev.github.io/player/)] [[PSD / Rig Importer](https://livliv-dev.github.io/player/example/import.html)] [[npm](https://www.npmjs.com/package/@livliv-dev/player)]
+
+Zero-dependency WebGL2 character player (~57 KB gzipped, Apache-2.0, 1.7k+ GitHub stars) featuring audio/text lip sync, MediaPipe webcam face tracking, soft-part ear/cheek physics, and `@livliv-dev/player/import` to directly drive layered PSD files and Nano Banana 3 layered avatar packages (`.k2d`, LangCore, KomaRig, LobeHub, etc.) in the browser. Ships with 23 starter characters and is integrated by projects including [AITuberKit](https://github.com/tegnike/aituber-kit) and [VTuber Stage](https://github.com/livliv-dev/vtuber-stage).
+
 ## 3D/4D Human Avatar Generation and Animation
 
 **Generative Human Geometry Distribution.**<br>
