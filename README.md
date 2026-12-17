@@ -38,6 +38,11 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 ## Industry Demo or Product
 
+**AIVideoChat — Browser Voice-to-Live-Video Interactive AI Avatar Studio.**<br>
+2026. [[Live Studio](https://aivideochat.im/interactive-ai-avatar)] [[Conversational Avatar](https://aivideochat.im/conversational-ai-avatar)]
+
+Real-time browser WebRTC studio for spoken microphone conversations with 7 lip-synced AI video partners (user webcam stays off by default, zero app download).
+
 **SpatialReal — Real-time Lip-Synced Avatar Rendering for Voice AI Agents.**<br>
 *SpatialReal Team.*<br>
 2025. [[Website](https://spatialreal.ai/)] [[Docs](https://docs.spatialreal.ai/overview/introduction)] [[LiveKit Plugin](https://github.com/spatialwalk/livekit-plugins-spatialreal)]
