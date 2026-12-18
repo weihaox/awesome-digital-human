@@ -44,6 +44,12 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 Real-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via `pip install livekit-plugins-spatialreal`. Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.
 
+**gemini-live-lipsync — Zero-Dependency Client-Side Gemini Live Voice-to-Avatar Lip-Sync.**<br>
+*Md. Abu Bokkor.*<br>
+2026. [[GitHub](https://github.com/abubokkor-cse/gemini-live-lipsync)] [[npm](https://www.npmjs.com/package/gemini-live-lipsync)] [[Live Demo](https://abubokkor-cse.github.io/gemini-live-lipsync/examples/livliv-demo.html)]
+
+Zero-dependency browser library (`npm install gemini-live-lipsync`, MIT) that bridges Gemini Live API's native 24 kHz PCM16 audio directly to real-time 60 FPS ARKit/Oculus viseme weights for Three.js, VRM, Ready Player Me, TalkingHead, Live2D, and 2.5D avatars, with built-in gapless Web Audio playback, 16 kHz mic streaming, and instant barge-in.
+
 ## 3D/4D Human Avatar Generation and Animation
 
 **Generative Human Geometry Distribution.**<br>
