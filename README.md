@@ -44,6 +44,12 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 Real-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via `pip install livekit-plugins-spatialreal`. Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.
 
+**Selvia AI — Real-time 3D Talking Avatars for Websites and Kiosks.**<br>
+*Selvia AI Team.*<br>
+2026. [[JS Quickstart](https://github.com/selvia-ai/selvia-ai-js-quickstart)] [[React Demo](https://github.com/selvia-ai/selvia-ai-react-demo)] [[Python Quickstart](https://github.com/selvia-ai/selvia-ai-python-quickstart)] [[MCP Examples](https://github.com/selvia-ai/selvia-ai-mcp-examples)]
+
+Real-time 3D avatars that hold voice conversations with visitors, through an API and a hosted MCP server. Replies in under a second, 75 languages, MIT-licensed starter code.
+
 ## 3D/4D Human Avatar Generation and Animation
 
 **Generative Human Geometry Distribution.**<br>
