@@ -38,11 +38,23 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 ## Industry Demo or Product
 
+**Lucidpic — AI Person Generator for Consistent Photos and Videos.**<br>
+*Lucidpic Team.*<br>
+2026. [[Website](https://lucidpic.com/)]
+
+AI person generator: describe a person or upload photos to train a custom character model, then generate unlimited realistic images and video clips of the same person with a consistent face and style. Freemium, browser-based.
+
 **SpatialReal — Real-time Lip-Synced Avatar Rendering for Voice AI Agents.**<br>
 *SpatialReal Team.*<br>
 2025. [[Website](https://spatialreal.ai/)] [[Docs](https://docs.spatialreal.ai/overview/introduction)] [[LiveKit Plugin](https://github.com/spatialwalk/livekit-plugins-spatialreal)]
 
 Real-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via `pip install livekit-plugins-spatialreal`. Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.
+
+**NanoAvatar: Real-Time Talking Avatars on Android.**<br>
+*[wpydcr](https://github.com/wpydcr).*<br>
+2026. [[Code](https://github.com/wpydcr/NanoAvatar)] [[Models](https://huggingface.co/wpydcr/NanoAvatar)] [[Demo](https://github.com/wpydcr/NanoAvatar#demo)] [[Android APK](https://github.com/wpydcr/NanoAvatar/releases/latest)]
+
+Audio-driven talking avatars rendered locally on Android, with streaming generation and an offline voice-recording demo. Also includes a local NVIDIA GPU runtime.
 
 ## 3D/4D Human Avatar Generation and Animation
 
@@ -1369,6 +1381,10 @@ TOG 2012. [[PDF](https://dl.acm.org/citation.cfm?doid=2185520.2185531)] [[Projec
 **HairPort: In-context 3D-aware Hair Import and Transfer for Images.**<br>
 *Alireza Heidari, Amir Alimohammadi, Ali Mahdavi-Amiri.*<br> 
 SIGGRAPH 2026. [[PDF](https://arxiv.org/abs/2606.12562)] [[Project](https://deepmancer.github.io/HairPort/)] [[Code](https://github.com/deepmancer/HairPort)] [[Data](https://huggingface.co/datasets/deepmancer/baldy)]
+
+**PVSync: A Unified Lip-Sync Expert for Timing and Articulation.**<br>
+*Kevin Stephen, Varun Menon, Timo Mertens, Nikita Drobyshev.*<br> 
+arXiv 2026. [[PDF](https://arxiv.org/abs/2610.09223)]
 
 **FaceShot: Bring Any Character into Life.**<br>
 *Junyao Gao, Yanan Sun, Fei Shen, Xin Jiang, Zhening Xing, Kai Chen, Cairong Zhao.*<br> 
