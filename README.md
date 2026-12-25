@@ -1378,6 +1378,10 @@ TOG 2012. [[PDF](https://dl.acm.org/citation.cfm?doid=2185520.2185531)] [[Projec
 
 ## Human Image and Video Generation
 
+**HairPort: In-context 3D-aware Hair Import and Transfer for Images.**<br>
+*Alireza Heidari, Amir Alimohammadi, Ali Mahdavi-Amiri.*<br> 
+SIGGRAPH 2026. [[PDF](https://arxiv.org/abs/2606.12562)] [[Project](https://deepmancer.github.io/HairPort/)] [[Code](https://github.com/deepmancer/HairPort)] [[Data](https://huggingface.co/datasets/deepmancer/baldy)]
+
 **PVSync: A Unified Lip-Sync Expert for Timing and Articulation.**<br>
 *Kevin Stephen, Varun Menon, Timo Mertens, Nikita Drobyshev.*<br> 
 arXiv 2026. [[PDF](https://arxiv.org/abs/2610.09223)]
