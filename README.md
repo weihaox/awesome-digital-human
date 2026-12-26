@@ -50,6 +50,11 @@ AI person generator: describe a person or upload photos to train a custom charac
 
 Real-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via `pip install livekit-plugins-spatialreal`. Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.
 
+**ActLike AI — Put a Person from One Photo into a Short Video or Trend Clip.**<br>
+*ActLike AI Team.*<br>
+2026. [[Website](https://actlikeai.video/)] [[Trends](https://actlikeai.video/trends)]
+
+Web studio and iPhone app that places a person from a single photo into a short video clip while keeping the original motion, camera movement and audio. Works with preset one-person trend clips or user-uploaded MP4/MOV clips with up to two people; only the user's own photos or people who consented, no public figures.
 **TalkPix — Talking-Photo Video API.**<br>
 *TalkPix Team.*<br>
 2026. [[Website](https://www.talkpix.ai/)] [[API Docs](https://www.talkpix.ai/developers)] [[Examples](https://github.com/TalkPix-AI/talkpix-api-examples)] [[MCP Server](https://github.com/TalkPix-AI/talkpix-mcp)]
