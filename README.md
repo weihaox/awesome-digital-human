@@ -38,6 +38,10 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 ## Industry Demo or Product
 
+**AIVideoChat — Browser Voice-to-Live-Video Interactive AI Avatar Studio.**<br>
+2026. [[Live Studio](https://aivideochat.im/interactive-ai-avatar)] [[Conversational Avatar](https://aivideochat.im/conversational-ai-avatar)]
+
+Real-time browser WebRTC studio for spoken microphone conversations with 7 lip-synced AI video partners (user webcam stays off by default, zero app download).
 **Lucidpic — AI Person Generator for Consistent Photos and Videos.**<br>
 *Lucidpic Team.*<br>
 2026. [[Website](https://lucidpic.com/)]
