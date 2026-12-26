@@ -1763,6 +1763,8 @@ ICCV 2021. [[PDF](https://arxiv.org/abs/2102.01690)]
 
 - `AGORA`. AGORA, proposed at CVPR 2021 [paper](https://openaccess.thecvf.com/content/CVPR2021/papers/Patel_AGORA_Avatars_in_Geography_Optimized_for_Regression_Analysis_CVPR_2021_paper.pdf), consists of 4240 scans spanning more than 350 unique subjects, all paired with SMPL-X fits.
 
+- `HSRD-100`. [HSRD-100](https://huggingface.co/datasets/digitalrealitylab/HSRD-100) contains 100 photogrammetry scans of 10 real people (10 poses each) with OBJ meshes in four levels of detail, 16K textures, source photos, RealityCapture data and per-person and per-pose metadata, released under CC BY 4.0.
+
 ## Applications
 
 ### Fitness Training
