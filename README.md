@@ -54,6 +54,11 @@ AI person generator: describe a person or upload photos to train a custom charac
 
 Real-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via `pip install livekit-plugins-spatialreal`. Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.
 
+**gemini-live-lipsync — Zero-Dependency Client-Side Gemini Live Voice-to-Avatar Lip-Sync.**<br>
+*Md. Abu Bokkor.*<br>
+2026. [[GitHub](https://github.com/abubokkor-cse/gemini-live-lipsync)] [[npm](https://www.npmjs.com/package/gemini-live-lipsync)] [[Live Demo](https://abubokkor-cse.github.io/gemini-live-lipsync/examples/livliv-demo.html)]
+
+Zero-dependency browser library (`npm install gemini-live-lipsync`, MIT) that bridges Gemini Live API's native 24 kHz PCM16 audio directly to real-time 60 FPS ARKit/Oculus viseme weights for Three.js, VRM, Ready Player Me, TalkingHead, Live2D, and 2.5D avatars, with built-in gapless Web Audio playback, 16 kHz mic streaming, and instant barge-in.
 **LivLiv Player — Lightweight WebGL2 2.5D Avatar Player for Layered PSD, NB3 Rigs, VRM & PNGTuber.**<br>
 *LivLiv Team.*<br>
 2026. [[GitHub](https://github.com/livliv-dev/player)] [[Live Demo](https://livliv-dev.github.io/player/)] [[PSD / Rig Importer](https://livliv-dev.github.io/player/example/import.html)] [[npm](https://www.npmjs.com/package/@livliv-dev/player)]
