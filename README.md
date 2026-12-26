@@ -62,6 +62,12 @@ Commercial REST API and web app that animate a single portrait photo into a lip-
 
 Audio-driven talking avatars rendered locally on Android, with streaming generation and an offline voice-recording demo. Also includes a local NVIDIA GPU runtime.
 
+**MeshLite: Real-Time Interactive AI Avatars for Websites and Voice Agents.**<br>
+*Toda Labs.*<br>
+2026. [[Website](https://meshlite.io/)] [[Docs](https://meshlite.io/docs)] [[LiveKit Plugin](https://github.com/meshlite-avatar/livekit-plugins-meshlite)]
+
+Interactive AI avatars drawn on the visitor's own device. Integrates with LiveKit voice agents via `pip install livekit-plugins-meshlite` and with Pipecat bots via `pip install pipecat-meshlite`. Commercial service with a free plan; the plugins are Apache-2.0.
+
 ## 3D/4D Human Avatar Generation and Animation
 
 **Generative Human Geometry Distribution.**<br>
