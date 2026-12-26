@@ -42,12 +42,45 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 2026. [[Live Studio](https://aivideochat.im/interactive-ai-avatar)] [[Conversational Avatar](https://aivideochat.im/conversational-ai-avatar)]
 
 Real-time browser WebRTC studio for spoken microphone conversations with 7 lip-synced AI video partners (user webcam stays off by default, zero app download).
+**Lucidpic — AI Person Generator for Consistent Photos and Videos.**<br>
+*Lucidpic Team.*<br>
+2026. [[Website](https://lucidpic.com/)]
+
+AI person generator: describe a person or upload photos to train a custom character model, then generate unlimited realistic images and video clips of the same person with a consistent face and style. Freemium, browser-based.
 
 **SpatialReal — Real-time Lip-Synced Avatar Rendering for Voice AI Agents.**<br>
 *SpatialReal Team.*<br>
 2025. [[Website](https://spatialreal.ai/)] [[Docs](https://docs.spatialreal.ai/overview/introduction)] [[LiveKit Plugin](https://github.com/spatialwalk/livekit-plugins-spatialreal)]
 
 Real-time lip-synced avatar rendering SDK for voice AI agents. Integrates with LiveKit voice agents via `pip install livekit-plugins-spatialreal`. Sub-1.5s latency, 10-20 KB/s bandwidth (vs 1-2 MB/s for cloud rendering), free avatar library, MIT licensed.
+
+**LivLiv Player — Lightweight WebGL2 2.5D Avatar Player for Layered PSD, NB3 Rigs, VRM & PNGTuber.**<br>
+*LivLiv Team.*<br>
+2026. [[GitHub](https://github.com/livliv-dev/player)] [[Live Demo](https://livliv-dev.github.io/player/)] [[PSD / Rig Importer](https://livliv-dev.github.io/player/example/import.html)] [[npm](https://www.npmjs.com/package/@livliv-dev/player)]
+
+Zero-dependency WebGL2 character player (~57 KB gzipped, Apache-2.0, 1.7k+ GitHub stars) featuring audio/text lip sync, MediaPipe webcam face tracking, soft-part ear/cheek physics, and `@livliv-dev/player/import` to directly drive layered PSD files and Nano Banana 3 layered avatar packages (`.k2d`, LangCore, KomaRig, LobeHub, etc.) in the browser. Ships with 23 starter characters and is integrated by projects including [AITuberKit](https://github.com/tegnike/aituber-kit) and [VTuber Stage](https://github.com/livliv-dev/vtuber-stage).
+**ActLike AI — Put a Person from One Photo into a Short Video or Trend Clip.**<br>
+*ActLike AI Team.*<br>
+2026. [[Website](https://actlikeai.video/)] [[Trends](https://actlikeai.video/trends)]
+
+Web studio and iPhone app that places a person from a single photo into a short video clip while keeping the original motion, camera movement and audio. Works with preset one-person trend clips or user-uploaded MP4/MOV clips with up to two people; only the user's own photos or people who consented, no public figures.
+**TalkPix — Talking-Photo Video API.**<br>
+*TalkPix Team.*<br>
+2026. [[Website](https://www.talkpix.ai/)] [[API Docs](https://www.talkpix.ai/developers)] [[Examples](https://github.com/TalkPix-AI/talkpix-api-examples)] [[MCP Server](https://github.com/TalkPix-AI/talkpix-mcp)]
+
+Commercial REST API and web app that animate a single portrait photo into a lip-synced talking video from a text script or uploaded audio. Async jobs with webhooks, Python and Node clients, and a remote MCP server for use from Claude or ChatGPT.
+
+**NanoAvatar: Real-Time Talking Avatars on Android.**<br>
+*[wpydcr](https://github.com/wpydcr).*<br>
+2026. [[Code](https://github.com/wpydcr/NanoAvatar)] [[Models](https://huggingface.co/wpydcr/NanoAvatar)] [[Demo](https://github.com/wpydcr/NanoAvatar#demo)] [[Android APK](https://github.com/wpydcr/NanoAvatar/releases/latest)]
+
+Audio-driven talking avatars rendered locally on Android, with streaming generation and an offline voice-recording demo. Also includes a local NVIDIA GPU runtime.
+
+**MeshLite: Real-Time Interactive AI Avatars for Websites and Voice Agents.**<br>
+*Toda Labs.*<br>
+2026. [[Website](https://meshlite.io/)] [[Docs](https://meshlite.io/docs)] [[LiveKit Plugin](https://github.com/meshlite-avatar/livekit-plugins-meshlite)]
+
+Interactive AI avatars drawn on the visitor's own device. Integrates with LiveKit voice agents via `pip install livekit-plugins-meshlite` and with Pipecat bots via `pip install pipecat-meshlite`. Commercial service with a free plan; the plugins are Apache-2.0.
 
 ## 3D/4D Human Avatar Generation and Animation
 
@@ -1371,6 +1404,14 @@ TOG 2012. [[PDF](https://dl.acm.org/citation.cfm?doid=2185520.2185531)] [[Projec
 
 ## Human Image and Video Generation
 
+**HairPort: In-context 3D-aware Hair Import and Transfer for Images.**<br>
+*Alireza Heidari, Amir Alimohammadi, Ali Mahdavi-Amiri.*<br> 
+SIGGRAPH 2026. [[PDF](https://arxiv.org/abs/2606.12562)] [[Project](https://deepmancer.github.io/HairPort/)] [[Code](https://github.com/deepmancer/HairPort)] [[Data](https://huggingface.co/datasets/deepmancer/baldy)]
+
+**PVSync: A Unified Lip-Sync Expert for Timing and Articulation.**<br>
+*Kevin Stephen, Varun Menon, Timo Mertens, Nikita Drobyshev.*<br> 
+arXiv 2026. [[PDF](https://arxiv.org/abs/2610.09223)]
+
 **FaceShot: Bring Any Character into Life.**<br>
 *Junyao Gao, Yanan Sun, Fei Shen, Xin Jiang, Zhening Xing, Kai Chen, Cairong Zhao.*<br> 
 ICLR 2025. [[PDF](https://arxiv.org/abs/2503.00740)] [[Project](https://faceshot2024.github.io/faceshot)]
@@ -1725,6 +1766,8 @@ ICCV 2021. [[PDF](https://arxiv.org/abs/2102.01690)]
 - `THUmanDataset`. [THUman](https://github.com/ZhengZerong/DeepHuman/tree/master/THUmanDataset) is a 3D real-world human model dataset containing approximately 7000 models.
 
 - `AGORA`. AGORA, proposed at CVPR 2021 [paper](https://openaccess.thecvf.com/content/CVPR2021/papers/Patel_AGORA_Avatars_in_Geography_Optimized_for_Regression_Analysis_CVPR_2021_paper.pdf), consists of 4240 scans spanning more than 350 unique subjects, all paired with SMPL-X fits.
+
+- `HSRD-100`. [HSRD-100](https://huggingface.co/datasets/digitalrealitylab/HSRD-100) contains 100 photogrammetry scans of 10 real people (10 poses each) with OBJ meshes in four levels of detail, 16K textures, source photos, RealityCapture data and per-person and per-pose metadata, released under CC BY 4.0.
 
 ## Applications
 
