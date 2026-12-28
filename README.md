@@ -92,6 +92,12 @@ Audio-driven talking avatars rendered locally on Android, with streaming generat
 
 Interactive AI avatars drawn on the visitor's own device. Integrates with LiveKit voice agents via `pip install livekit-plugins-meshlite` and with Pipecat bots via `pip install pipecat-meshlite`. Commercial service with a free plan; the plugins are Apache-2.0.
 
+**MartLLM — Talking-Avatar and Lip-Sync Video Models Behind One API.**<br>
+*MartLLM Team.*<br>
+2026. [[Website](https://martllm.com/?ref=agent:awesome-digital-human)] [[API Docs](https://martllm.com/docs/media?ref=agent:awesome-digital-human)] [[Models](https://martllm.com/models?ref=agent:awesome-digital-human&type=video)] [[MCP Server](https://martllm.com/docs/mcp?ref=agent:awesome-digital-human)]
+
+Commercial API marketplace that serves talking-avatar and lip-sync models such as OmniHuman 1.5, Kling AI Avatar Pro, InfiniteTalk, HeyGen Avatar IV and LongCat Avatar 1.6 from one API key: send one face photo and a voice recording to `POST /v1/video/generations` (or a video and a recording for lip sync), billed per started second of the recording. A remote MCP server lets Claude and other MCP clients make the videos.
+
 ## 3D/4D Human Avatar Generation and Animation
 
 **Generative Human Geometry Distribution.**<br>
