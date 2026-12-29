@@ -98,6 +98,11 @@ Interactive AI avatars drawn on the visitor's own device. Integrates with LiveKi
 
 Commercial API marketplace that serves talking-avatar and lip-sync models such as OmniHuman 1.5, Kling AI Avatar Pro, InfiniteTalk, HeyGen Avatar IV and LongCat Avatar 1.6 from one API key: send one face photo and a voice recording to `POST /v1/video/generations` (or a video and a recording for lip sync), billed per started second of the recording. A remote MCP server lets Claude and other MCP clients make the videos.
 
+**TalkAlive — Apache-2.0 Real-Time Interactive Digital Human Runtime (WebRTC Lip-Sync, Browser Live Demo).**<br>
+2026. [[Code](https://github.com/dingguoliang8-eng/TalkAlive)] [[Live Demo](https://dingguoliang8-eng.github.io/TalkAlive/)]
+
+Modular real-time conversational avatar runtime: LLM-driven `[emo:*]` emotion choreography, barge-in via `turn_id` cancellation, in-browser WebGL2 green-screen background swap, 6 pluggable ASR/LLM/TTS/lip-sync/knowledge/tool slots. Runs on a laptop without a GPU (mock lip-sync) and switches to MuseTalk 1.5 over WebRTC on GPU. No model weights bundled.
+
 ## 3D/4D Human Avatar Generation and Animation
 
 **Generative Human Geometry Distribution.**<br>
