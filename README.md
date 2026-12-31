@@ -74,6 +74,13 @@ Zero-dependency WebGL2 character player (~57 KB gzipped, Apache-2.0, 1.7k+ GitHu
 2026. [[Website](https://actlikeai.video/)] [[Trends](https://actlikeai.video/trends)]
 
 Web studio and iPhone app that places a person from a single photo into a short video clip while keeping the original motion, camera movement and audio. Works with preset one-person trend clips or user-uploaded MP4/MOV clips with up to two people; only the user's own photos or people who consented, no public figures.
+
+**Twistavo — Replace 1 to 4 People in a Filmed Clip.**<br>
+*AZERIA IT.*<br>
+2026. [[Website](https://twistavo.com)]
+
+AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image.
+
 **TalkPix — Talking-Photo Video API.**<br>
 *TalkPix Team.*<br>
 2026. [[Website](https://www.talkpix.ai/)] [[API Docs](https://www.talkpix.ai/developers)] [[Examples](https://github.com/TalkPix-AI/talkpix-api-examples)] [[MCP Server](https://github.com/TalkPix-AI/talkpix-mcp)]
