@@ -38,6 +38,12 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 ## Industry Demo or Product
 
+**Almighty: Single-Image to Rigged 3D VRM Avatar & Game Character Studio.**<br>
+*Almighty Team.*<br>
+2026. [[Image to VRM](https://almighty.you/image-to-vrm)] [[Free VRM & VRMA](https://almighty.you/free-vrm-models)] [[API & MCP](https://almighty.you/mcp)]
+
+Browser studio that converts a single portrait or concept illustration into a rigged humanoid VRM 1.0, VRChat, GLB, or FBX 3D avatar with 52 ARKit facial blendshapes, browser face-tracking preview, and 34 CC0 `.vrma` emotion animations. Includes free zero-upload browser converters (VRM, GLB, FBX, PMX, STL) and a hosted MCP/REST API for coding agents.
+
 **AIVideoChat — Browser Voice-to-Live-Video Interactive AI Avatar Studio.**<br>
 2026. [[Live Studio](https://aivideochat.im/interactive-ai-avatar)] [[Conversational Avatar](https://aivideochat.im/conversational-ai-avatar)]
 
