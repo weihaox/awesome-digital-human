@@ -116,6 +116,12 @@ Commercial API marketplace that serves talking-avatar and lip-sync models such a
 
 Modular real-time conversational avatar runtime: LLM-driven `[emo:*]` emotion choreography, barge-in via `turn_id` cancellation, in-browser WebGL2 green-screen background swap, 6 pluggable ASR/LLM/TTS/lip-sync/knowledge/tool slots. Runs on a laptop without a GPU (mock lip-sync) and switches to MuseTalk 1.5 over WebRTC on GPU. No model weights bundled.
 
+**FastFaceSwap — Real-Time Webcam Face Swap, Restyle and Live Outfit Try-On on Cloud GPUs.**<br>
+*FastFaceSwap Team.*<br>
+2026. [[Website](https://fastfaceswap.live/)] [[Desktop App](https://github.com/fastfaceswap/fastfaceswap-desktop)] [[Chrome Extension](https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo)]
+
+Live video studio that swaps the user's webcam face with a face they have permission to use, restyles the whole frame (anime, 3D, watercolor), or redresses the upper body in a chosen outfit. Rendering runs on remote GPUs over WebRTC, so no local GPU is needed. Works in the browser, as a Chrome extension, or through a Windows 1080p virtual camera with a lip-synced virtual microphone for OBS, Zoom, Discord and Google Meet. Commercial service with paid credits and a 60-second free trial.
+
 ## 3D/4D Human Avatar Generation and Animation
 
 **Generative Human Geometry Distribution.**<br>
