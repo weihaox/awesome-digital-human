@@ -38,6 +38,12 @@ Conference or Journal Year. [[PDF](link)] [[Project](link)] [[Code](link)] [[Dat
 
 ## Industry Demo or Product
 
+**GenPlenty Mimic Motion — Reference Video to Character Animation.**<br>
+*Creative Value Technology Limited.*<br>
+[[Website](https://genplenty.com/mimic-motion)]
+
+A character image supplies the appearance, while a short performance video guides pose and timing. Examples include transferring a wave or a dance to an illustrated character.
+
 **Almighty: Single-Image to Rigged 3D VRM Avatar & Game Character Studio.**<br>
 *Almighty Team.*<br>
 2026. [[Image to VRM](https://almighty.you/image-to-vrm)] [[Free VRM & VRMA](https://almighty.you/free-vrm-models)] [[API & MCP](https://almighty.you/mcp)]
